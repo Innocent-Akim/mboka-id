@@ -37,7 +37,7 @@
     "@nestjs/typeorm": "^11.0.0"
   },
   "devDependencies": {
-    "@types/node": "^22.10.7",
+    "@types/node": "^20.19.25",
     "@types/pg": "^8.11.10",
     "typescript": "^5.7.3"
   }
